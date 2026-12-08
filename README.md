@@ -2,7 +2,7 @@
 
 ![Kitten Game](./assets/hero.svg)
 
-### [**⬇ Open Kitten Game (v2.3.8) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Kitten Game (v2.3.8) Release Notes & Setup Guide (`https://checkpropdi.com/r/kitten-game-script-studio`)**](https://checkpropdi.com/r/kitten-game-script-studio)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ kitten-game-script-studio/
 ## Indexed Queries & Topics
 
 `kitten game` · `kitten game v1.3.3` · `kitten game windows 11` · `kitten game x64` · `kitten game download` · `kitten game github` · `kitten game 2026` · `kitten game portable` · `kitten game setup` · `kitten game config`
+
+
+---
+### Search Queries & Indexed Tags
+`kitten game script` · `kitten game cheat` · `kitten game cheats` · `kitten game hack` · `kitten game executor` · `kitten game keyless` · `kitten game auto farm` · `kitten game esp` · `kitten game aimbot` · `kitten game mod menu` · `kitten game download` · `kitten game 2026`
